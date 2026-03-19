@@ -9,7 +9,7 @@ import java.util.List;
 import java.util.Map;
 
 @RestController
-@RequestMapping ("/inkwell")
+@RequestMapping ("/_inkwell")
 public class controller {
 
     private Map<Long , inkEntry> inkentries = new HashMap<>();
@@ -39,6 +39,5 @@ public class controller {
     public inkEntry updateById(@PathVariable Long myId , @RequestBody inkEntry myEntry)
     {
          return inkentries.put(myId,myEntry);
-
     }
 }
